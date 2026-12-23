@@ -9,7 +9,7 @@
 
 ## ⚡ Project spotlight
 
-> **FlashShare · Share a link that expires**
+> **FlashShare**
 >
 > FlashShare lets you share a note or code snippet and choose how long the link stays active. When time runs out, the server removes the content from memory.
 >
