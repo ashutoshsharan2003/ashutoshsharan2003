@@ -257,8 +257,6 @@
         <strong>🦷 OralVis Healthcare</strong>
       </a>
       <br><br>
-      <img src="https://img.shields.io/badge/In_Progress-F59E0B?style=flat-square"
-      alt="In Progress">
     </td>
     <td>
       A healthcare application for dental image submissions,
