@@ -31,7 +31,7 @@
   <a href="https://ashutoshsharan-portfolio.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-14B8A6?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio">
   </a>
-  <a href="https://www.linkedin.com/in/ashutosh-sharan-354850378/">
+  <a href="https://www.linkedin.com/in/ashutosh-sharan-dev/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:ashutoshsharan22@gmail.com">
@@ -508,7 +508,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ashutosh-sharan-354850378/">
+  <a href="https://www.linkedin.com/in/ashutosh-sharan-dev/">
     <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"
     alt="Connect on LinkedIn">
   </a>
