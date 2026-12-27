@@ -1,8 +1,15 @@
+
 <!-- HEADER BANNER -->
 
-<img width="100%" alt="Ashutosh Sharan | Full Stack Developer"
-src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,55:4f46e5,100:9333ea&height=200&section=header&text=Ashutosh%20Sharan&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20React%20%26%20Node.js&descAlignY=57&descSize=19">
-
+<p align="center">
+  <a href="https://ashutoshsharan-portfolio.netlify.app/">
+    <img
+      width="100%"
+      alt="Ashutosh Sharan | Full Stack Developer"
+      src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:06b6d4,55:4f46e5,100:9333ea&amp;height=220&amp;section=header&amp;text=Ashutosh%20Sharan&amp;fontSize=55&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Full%20Stack%20Developer%20%7C%20React%20%2B%20Node.js&amp;descAlignY=58&amp;descSize=20"
+    />
+  </a>
+</p>
 <!-- TYPING ANIMATION -->
 
 <p align="center">
