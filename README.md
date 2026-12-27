@@ -1,23 +1,31 @@
-<!-- HEADER BANNER -->
+<!-- ===================================================== -->
+<!--                    HEADER BANNER                      -->
+<!-- ===================================================== -->
 
 <p align="center">
-  <img width="100%"
+  <img
+    width="100%"
     alt="Ashutosh Sharan | Full Stack Developer"
-    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:06b6d4,55:4f46e5,100:9333ea&amp;height=220&amp;section=header&amp;text=Ashutosh%20Sharan&amp;fontSize=55&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Full%20Stack%20Developer%20%7C%20React%20%2B%20Node.js&amp;descAlignY=58&amp;descSize=20">
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:06b6d4,55:4f46e5,100:9333ea&amp;height=220&amp;section=header&amp;text=Ashutosh%20Sharan&amp;fontSize=55&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Full%20Stack%20Developer%20%7C%20React%20%2B%20Node.js%20%2B%20Python&amp;descAlignY=58&amp;descSize=18"
+  />
 </p>
 
 <!-- TYPING ANIMATION -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=06B6D4&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Web+Developer;React.js+%7C+Node.js+%7C+Python;AI+and+Machine+Learning+Enthusiast;Always+Learning+and+Building"
-  alt="Typing Animation">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=06B6D4&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Web+Developer;React.js+%7C+Node.js+%7C+Python;Building+Applications+and+REST+APIs;Exploring+AI+and+Machine+Learning;Always+Learning+and+Building"
+    alt="Developer Introduction"
+  />
 </p>
 
 <p align="center">
-  <strong>Open to Software Engineering Opportunities in India 🇮🇳</strong>
+  <strong>
+    Open to Software Engineering Opportunities in India 🇮🇳
+  </strong>
 </p>
 
-<!-- SOCIAL AND PORTFOLIO LINKS -->
+<!-- SOCIAL LINKS -->
 
 <p align="center">
   <a href="https://ashutoshsharan-portfolio.netlify.app/">
@@ -36,39 +44,106 @@
 
 <hr>
 
-<!-- ABOUT ME -->
+<!-- ===================================================== -->
+<!--                       ABOUT ME                        -->
+<!-- ===================================================== -->
 
 <h2>👨‍💻 About Me</h2>
 
 <p>
-  I am <strong>Ashutosh Sharan</strong>, a Computer Science and Engineering
-  graduate from <strong>Chandigarh University</strong> with a strong interest
-  in software development, full-stack web development, artificial intelligence
-  and machine learning.
+  I'm <strong>Ashutosh Sharan</strong>, a Computer Science and Engineering
+  graduate from <strong>Chandigarh University</strong> with six months of
+  full-stack web development internship experience.
 </p>
 
 <p>
-  I enjoy building practical applications, developing backend systems,
-  exploring emerging technologies and solving real-world problems through code.
-  My experience includes developing responsive web applications, integrating
-  REST APIs and working with databases.
+  I build web applications using React.js, Node.js and Express.js,
+  work with relational and NoSQL databases, and explore machine learning
+  and Linux automation through personal and academic projects.
 </p>
 
 <ul>
-  <li>🎓 B.Tech in Computer Science and Engineering</li>
-  <li>🏫 Chandigarh University, Punjab, India</li>
+  <li>🎓 B.Tech in Computer Science and Engineering — 2026</li>
   <li>💼 Former Full Stack Web Development Intern at Labmentix</li>
-  <li>💻 Working with React.js, Node.js, Express.js and Python</li>
-  <li>🤖 Exploring Artificial Intelligence and Machine Learning</li>
+  <li>💻 Focused on Full Stack and Backend Development</li>
   <li>🔬 Researching Self-Healing Infrastructure for Linux Systems</li>
-  <li>🌱 Strengthening Data Structures, Algorithms and System Design skills</li>
-  <li>🚀 Open to Software Developer and Full Stack Developer roles</li>
-  <li>📍 India</li>
+  <li>🌱 Improving my problem-solving and system design skills</li>
+  <li>📍 Based in India</li>
 </ul>
 
 <hr>
 
-<!-- PROFESSIONAL EXPERIENCE -->
+<!-- ===================================================== -->
+<!--                     MY PORTFOLIO                      -->
+<!-- ===================================================== -->
+
+<h2>🌐 My Portfolio</h2>
+
+<p>
+  Explore my projects, technical skills, academic background and
+  research through my personal developer portfolio.
+</p>
+
+<table width="100%">
+  <tr>
+    <th align="center">Platform</th>
+    <th align="center">Website</th>
+    <th align="center">Deployment</th>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=netlify"
+      width="40" alt="Netlify">
+      <br>
+      <strong>Netlify</strong>
+    </td>
+    <td align="center">
+      <a href="https://ashutoshsharan-portfolio.netlify.app/">
+        <img src="https://img.shields.io/badge/Visit_Portfolio-00C7B7?style=for-the-badge&amp;logo=netlify&amp;logoColor=white"
+        alt="Visit Primary Portfolio">
+      </a>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Primary-16A34A?style=flat-square"
+      alt="Primary Deployment">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=vercel"
+      width="40" alt="Vercel">
+      <br>
+      <strong>Vercel</strong>
+    </td>
+    <td align="center">
+      <a href="https://ashutosh-sharan-flax.vercel.app/">
+        <img src="https://img.shields.io/badge/Visit_Portfolio-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"
+        alt="Visit Secondary Portfolio">
+      </a>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Secondary-6366F1?style=flat-square"
+      alt="Secondary Deployment">
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<p align="center">
+  <a href="https://ashutoshsharan-portfolio.netlify.app/resume.pdf">
+    <img src="https://img.shields.io/badge/View_My_Resume-4F46E5?style=for-the-badge&amp;logo=googledocs&amp;logoColor=white"
+    alt="View Resume">
+  </a>
+</p>
+
+<hr>
+
+<!-- ===================================================== -->
+<!--                PROFESSIONAL EXPERIENCE                -->
+<!-- ===================================================== -->
 
 <h2>💼 Professional Experience</h2>
 
@@ -80,65 +155,93 @@
 </p>
 
 <ul>
-  <li>Developed responsive web interfaces using React.js and JavaScript.</li>
-  <li>Integrated frontend components with RESTful APIs.</li>
-  <li>Worked with Node.js and Express.js for backend development.</li>
-  <li>Performed database operations and wrote database queries.</li>
-  <li>Identified and resolved frontend and backend issues.</li>
-  <li>Collaborated with team members on feature development and testing.</li>
+  <li>
+    Developed responsive web interfaces and reusable components
+    using React.js and JavaScript.
+  </li>
+  <li>
+    Integrated frontend applications with RESTful APIs using
+    Node.js and Express.js.
+  </li>
+  <li>
+    Worked with databases to perform CRUD operations and
+    manage application data.
+  </li>
+  <li>
+    Debugged frontend and backend issues and collaborated with
+    team members on feature development and testing.
+  </li>
 </ul>
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,js,nodejs,express,mongodb,mysql,git"
-  alt="Internship Technologies">
+  alt="React, JavaScript, Node.js, Express, MongoDB, MySQL and Git">
 </p>
 
 <hr>
 
-<!-- PROJECT SPOTLIGHT -->
+<!-- ===================================================== -->
+<!--                   PROJECT SPOTLIGHT                   -->
+<!-- ===================================================== -->
 
 <h2>⚡ Project Spotlight</h2>
 
-<h3>🔐 FlashShare — Ephemeral Content Sharing Platform</h3>
+<h3>
+  <a href="https://github.com/ashutoshsharan2003/FlashShare">
+    🔐 FlashShare — Ephemeral Content Sharing Platform
+  </a>
+</h3>
 
 <blockquote>
   <p>
-    FlashShare allows users to share notes and code snippets through
-    temporary links with configurable expiration times.
-  </p>
-  <p>
-    The project explores how a server can share content without
-    retaining a permanent copy. Once the expiration time is reached,
-    the server removes the content from memory.
+    <strong>
+      How can users share information online without leaving
+      a permanent copy on the server?
+    </strong>
   </p>
 </blockquote>
+
+<p>
+  FlashShare explores this problem through temporary content sharing.
+  Users can share notes and code snippets using links with configurable
+  expiration times. The server stores content in memory and removes
+  it when the selected duration expires.
+</p>
 
 <h4>✨ Key Features</h4>
 
 <ul>
-  <li>Temporary content sharing</li>
-  <li>Configurable expiration time</li>
-  <li>Automatic content deletion</li>
-  <li>In-memory data storage</li>
-  <li>No permanent database storage</li>
+  <li>Temporary links for sharing text and code snippets</li>
+  <li>User-defined content expiration</li>
+  <li>Automatic removal of expired content</li>
+  <li>In-memory storage without a persistent database</li>
 </ul>
 
-<h4>🛠️ Technologies Used</h4>
+<h4>🛠️ Technology Stack</h4>
 
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,js,html,css"
-  alt="FlashShare Technologies">
+  alt="Node.js, Express.js, JavaScript, HTML and CSS">
+</p>
+
+<p>
+  <a href="https://github.com/ashutoshsharan2003/FlashShare">
+    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"
+    alt="FlashShare Repository">
+  </a>
 </p>
 
 <hr>
 
-<!-- FEATURED PROJECTS -->
+<!-- ===================================================== -->
+<!--                   FEATURED PROJECTS                   -->
+<!-- ===================================================== -->
 
 <h2>🚀 Featured Projects</h2>
 
 <p>
-  A collection of my projects across web development, machine learning,
-  artificial intelligence, healthcare and system automation.
+  Selected projects across full-stack development, machine learning,
+  healthcare and system automation.
 </p>
 
 <table>
@@ -153,12 +256,17 @@
       <a href="https://github.com/ashutoshsharan2003/OralVis-Healthcare">
         <strong>🦷 OralVis Healthcare</strong>
       </a>
+      <br><br>
+      <img src="https://img.shields.io/badge/In_Progress-F59E0B?style=flat-square"
+      alt="In Progress">
     </td>
     <td>
-      A healthcare application under development for dental image
-      submissions, annotations and PDF report generation.
+      A healthcare application for dental image submissions,
+      administrative review, image annotation and PDF reporting.
     </td>
-    <td>React.js, Node.js, Express.js, MongoDB</td>
+    <td>
+      React.js, Node.js, Express.js, MongoDB
+    </td>
   </tr>
 
   <tr>
@@ -168,10 +276,12 @@
       </a>
     </td>
     <td>
-      A Python-based voice assistant that processes spoken
-      commands and performs corresponding actions.
+      A Python application that interprets spoken commands
+      and performs corresponding automated tasks.
     </td>
-    <td>Python, Speech Recognition</td>
+    <td>
+      Python, Speech Recognition
+    </td>
   </tr>
 
   <tr>
@@ -181,21 +291,28 @@
       </a>
     </td>
     <td>
-      A machine learning project that explores how movie data
+      A machine learning project exploring how movie attributes
       can help predict viewer ratings.
     </td>
-    <td>Python, Pandas, Jupyter Notebook, Machine Learning</td>
+    <td>
+      Python, Pandas, Jupyter Notebook
+    </td>
   </tr>
 
   <tr>
     <td>
       <strong>🔧 HESH</strong>
+      <br><br>
+      <img src="https://img.shields.io/badge/Research-8B5CF6?style=flat-square"
+      alt="Research Project">
     </td>
     <td>
-      A research framework for automated fault detection and
-      explainable recovery in Linux systems.
+      An explainable self-healing framework for detecting
+      system failures and selecting recovery actions in Linux.
     </td>
-    <td>Python, Linux, System Monitoring, Automation</td>
+    <td>
+      Python, Linux, Automation
+    </td>
   </tr>
 
   <tr>
@@ -203,10 +320,12 @@
       <strong>🏥 Medhā</strong>
     </td>
     <td>
-      A healthcare-focused frontend featuring responsive dashboards
-      and reusable user interface components.
+      A healthcare frontend featuring responsive dashboards,
+      reusable components and role-based interfaces.
     </td>
-    <td>React.js, JavaScript, HTML, CSS</td>
+    <td>
+      React.js, JavaScript, HTML, CSS
+    </td>
   </tr>
 
   <tr>
@@ -214,32 +333,28 @@
       <strong>✈️ Airfoil Noise Prediction</strong>
     </td>
     <td>
-      A regression-based machine learning project for predicting
-      airfoil noise using NASA's dataset.
+      A regression-based machine learning project using
+      NASA's Airfoil Self-Noise dataset to predict noise levels.
     </td>
-    <td>Python, Pandas, NumPy, Scikit-learn</td>
+    <td>
+      Python, Pandas, NumPy, Scikit-learn
+    </td>
   </tr>
 
   <tr>
     <td>
       <strong>🧠 Sarcasm Detection</strong>
+      <br><br>
+      <img src="https://img.shields.io/badge/Research-8B5CF6?style=flat-square"
+      alt="Research Project">
     </td>
     <td>
       Research exploring contextual embeddings and deep learning
-      techniques for sarcasm detection in social media.
-    </td>
-    <td>Python, NLP, RoBERTa, BiLSTM</td>
-  </tr>
-
-  <tr>
-    <td>
-      <strong>🚕 Tripzy</strong>
+      techniques for identifying sarcasm in social media text.
     </td>
     <td>
-      A responsive ride-booking interface designed to simplify
-      the user booking experience.
+      Python, NLP, RoBERTa, BiLSTM
     </td>
-    <td>Next.js, React.js, Tailwind CSS</td>
   </tr>
 
 </table>
@@ -255,63 +370,60 @@
 
 <hr>
 
-<!-- TECHNICAL SKILLS -->
+<!-- ===================================================== -->
+<!--                    TECHNICAL SKILLS                   -->
+<!-- ===================================================== -->
 
 <h2>🛠️ Technical Skills</h2>
 
 <h3>💻 Programming Languages</h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,c,cpp,solidity"
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,c,cpp,solidity&amp;perline=7"
   alt="Python, Java, JavaScript, TypeScript, C, C++ and Solidity">
 </p>
 
 <h3>🎨 Frontend Development</h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,vite"
-  alt="HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Bootstrap and Vite">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,vite&amp;perline=7"
+  alt="HTML, CSS, React.js, Next.js, Tailwind CSS, Bootstrap and Vite">
 </p>
 
-<h3>⚙️ Backend Development</h3>
+<h3>⚙️ Backend Development &amp; Databases</h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python"
-  alt="Node.js, Express.js and Python">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql"
+  alt="Node.js, Express.js, MongoDB and MySQL">
 </p>
 
-<h3>🗄️ Databases</h3>
+<h3>🤖 Machine Learning &amp; Data Science</h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql"
-  alt="MongoDB and MySQL">
-</p>
-
-<h3>🤖 Artificial Intelligence &amp; Machine Learning</h3>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,sklearn"
-  alt="Python and Scikit-learn">
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas">
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter">
-  <img src="https://img.shields.io/badge/Machine_Learning-7C3AED?style=for-the-badge" alt="Machine Learning">
-  <img src="https://img.shields.io/badge/NLP-0891B2?style=for-the-badge" alt="Natural Language Processing">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"
+  alt="Python">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white"
+  alt="NumPy">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white"
+  alt="Pandas">
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white"
+  alt="Scikit-learn">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&amp;logo=jupyter&amp;logoColor=white"
+  alt="Jupyter Notebook">
 </p>
 
 <h3>🔧 Developer Tools &amp; Platforms</h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,vercel,netlify"
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,vercel,netlify&amp;perline=7"
   alt="Git, GitHub, VS Code, Postman, Linux, Vercel and Netlify">
 </p>
 
 <hr>
 
-<!-- RESEARCH AND INNOVATION -->
+<!-- ===================================================== -->
+<!--                 RESEARCH AND INNOVATION               -->
+<!-- ===================================================== -->
 
 <h2>🔬 Research &amp; Innovation</h2>
 
@@ -325,118 +437,94 @@
 </blockquote>
 
 <p>
-  My research explores lightweight and explainable approaches to
-  automated infrastructure monitoring, failure detection and recovery
-  for Linux environments.
+  My research focuses on improving Linux system reliability through
+  lightweight monitoring, automated failure detection and explainable
+  recovery decisions.
 </p>
 
 <p>
-  The framework combines rule-based failure detection with historical
-  recovery information to support automated recovery decisions.
+  The proposed framework combines rule-based detection with historical
+  recovery information to evaluate potential recovery actions based on
+  fault severity, system load, recovery cost and previous outcomes.
 </p>
 
-<h4>Research Focus</h4>
+<h4>Research Highlights</h4>
 
 <ul>
-  <li>Real-time system monitoring</li>
-  <li>Rule-based failure detection</li>
-  <li>Recovery decision scoring</li>
+  <li>Real-time resource monitoring and failure detection</li>
+  <li>Decision scoring for automated recovery actions</li>
   <li>Historical failure-pattern analysis</li>
-  <li>Automated recovery workflows</li>
-  <li>Explainable decision-making</li>
-  <li>Infrastructure reliability and availability</li>
+  <li>Recovery safety controls and explainable system logs</li>
 </ul>
 
 <p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Automation-14B8A6?style=for-the-badge" alt="Automation">
-  <img src="https://img.shields.io/badge/System_Monitoring-7C3AED?style=for-the-badge" alt="System Monitoring">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black"
+  alt="Linux">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"
+  alt="Python">
+  <img src="https://img.shields.io/badge/Automation-14B8A6?style=for-the-badge"
+  alt="Automation">
+  <img src="https://img.shields.io/badge/System_Monitoring-7C3AED?style=for-the-badge"
+  alt="System Monitoring">
 </p>
 
 <hr>
 
-<!-- CORE COMPETENCIES -->
-
-<h2>🎯 Core Competencies</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Data_Structures-2563EB?style=for-the-badge" alt="Data Structures">
-  <img src="https://img.shields.io/badge/Algorithms-7C3AED?style=for-the-badge" alt="Algorithms">
-  <img src="https://img.shields.io/badge/OOP-059669?style=for-the-badge" alt="Object Oriented Programming">
-  <img src="https://img.shields.io/badge/DBMS-EA580C?style=for-the-badge" alt="DBMS">
-  <img src="https://img.shields.io/badge/Operating_Systems-0891B2?style=for-the-badge" alt="Operating Systems">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/REST_APIs-DC2626?style=for-the-badge" alt="REST APIs">
-  <img src="https://img.shields.io/badge/Problem_Solving-9333EA?style=for-the-badge" alt="Problem Solving">
-  <img src="https://img.shields.io/badge/Database_Management-0D9488?style=for-the-badge" alt="Database Management">
-  <img src="https://img.shields.io/badge/Debugging-4F46E5?style=for-the-badge" alt="Debugging">
-</p>
-
-<hr>
-
-<!-- CURRENT LEARNING -->
+<!-- ===================================================== -->
+<!--                     CURRENT FOCUS                     -->
+<!-- ===================================================== -->
 
 <h2>🌱 Currently Learning</h2>
 
 <ul>
-  <li>Advanced Data Structures and Algorithms</li>
-  <li>System Design and Scalable Architecture</li>
-  <li>Backend Development and API Optimization</li>
-  <li>Cloud Computing and DevOps Fundamentals</li>
-  <li>Artificial Intelligence and Machine Learning</li>
+  <li>
+    <strong>Data Structures &amp; Algorithms</strong> —
+    Improving problem-solving and coding efficiency.
+  </li>
+  <li>
+    <strong>Backend Engineering &amp; System Design</strong> —
+    Building reliable APIs and understanding scalable applications.
+  </li>
+  <li>
+    <strong>Cloud Computing &amp; DevOps</strong> —
+    Exploring deployment, automation and infrastructure management.
+  </li>
 </ul>
 
 <hr>
 
-<!-- PROFESSIONAL INTERESTS -->
-
-<h2>💡 Professional Interests</h2>
-
-<table>
-  <tr>
-    <td>💻 Software Engineering</td>
-    <td>🌐 Full Stack Development</td>
-  </tr>
-  <tr>
-    <td>⚙️ Backend Development</td>
-    <td>🤖 Artificial Intelligence</td>
-  </tr>
-  <tr>
-    <td>📊 Machine Learning</td>
-    <td>☁️ Cloud Computing</td>
-  </tr>
-  <tr>
-    <td>🔧 Linux Automation</td>
-    <td>🔬 Research and Innovation</td>
-  </tr>
-</table>
-
-<hr>
-
-<!-- CONTACT SECTION -->
+<!-- ===================================================== -->
+<!--                    CONTACT SECTION                    -->
+<!-- ===================================================== -->
 
 <h2 align="center">🤝 Let's Connect</h2>
 
 <p align="center">
-  I am open to software engineering opportunities, technical discussions,
-  research collaborations and exciting development projects.
+  I'm actively seeking entry-level opportunities in software engineering,
+  full-stack development and backend development.
+</p>
+
+<p align="center">
+  Feel free to reach out for job opportunities, technical discussions
+  or project collaborations.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ashutosh-sharan-354850378/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"
+    alt="Connect on LinkedIn">
   </a>
   <a href="mailto:ashutoshsharan22@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email">
+    <img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"
+    alt="Send an Email">
   </a>
 </p>
 
 <br>
 
-<!-- FOOTER -->
+<!-- ===================================================== -->
+<!--                        FOOTER                         -->
+<!-- ===================================================== -->
 
 <h3 align="center">Thank You for Visiting My GitHub Profile! 🚀</h3>
 
@@ -448,6 +536,8 @@
   Made with ❤️ by <strong>Ashutosh Sharan</strong>
 </p>
 
-<img width="100%"
-src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:06b6d4,55:4f46e5,100:9333ea&amp;height=120&amp;section=footer"
-alt="Footer">
+<img
+  width="100%"
+  src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:06b6d4,55:4f46e5,100:9333ea&amp;height=120&amp;section=footer"
+  alt="Footer Banner"
+/>
