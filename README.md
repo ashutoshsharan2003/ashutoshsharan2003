@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Open to junior software engineering roles in India</strong><br>
-  <a href="https://ashutosh-sharan-flax.vercel.app/">Portfolio</a> &nbsp; · &nbsp;
+  <a href="[https://ashutosh-sharan-flax.vercel.app/"](https://ashutoshsharan-portfolio.netlify.app/)>Portfolio</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/ashutosh-sharan-354850378/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="https://github.com/ashutoshsharan2003?tab=repositories">All repositories</a>
 </p>
